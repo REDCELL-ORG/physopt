@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physopt"
+version = "0.3.0"
+description = "Physics- and Geometry-Driven Low-VRAM Neural Network Optimizers (RCSO & SympSpecPro)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["deep-learning", "optimizer", "pytorch", "symplectic", "polar-decomposition", "llm", "low-vram"]
+dependencies = [
+    "torch>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["physopt*"]
